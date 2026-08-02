@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KakulProperties — We Sell Space</title>
+<meta name="description" content="Kakul Properties — Premium residential, commercial and industrial real estate across Delhi NCR. 25+ years of trusted, transparent property consulting.">
+
+<!-- Preconnect to every origin we're about to fetch from -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+
+<!-- Your own stylesheet: loaded blocking since it defines the
+     above-the-fold layout and must be ready before first paint -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Google Fonts, Font Awesome, Bootstrap: loaded non-blocking via
+     preload + swap so they never delay first paint -->
+<link rel="preload" as="style"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'">
+<link rel="preload" as="style"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      onload="this.onload=null;this.rel='stylesheet'">
+<link rel="preload" as="style"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      onload="this.onload=null;this.rel='stylesheet'">
+
+<!-- Fallback if JavaScript is disabled -->
+<noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</noscript>
+
+<!-- font-display:swap override for Font Awesome's icon fonts, so icon
+     glyphs never block text/paint while the webfont downloads -->
+<style>
+  @font-face{
+    font-family:"Font Awesome 6 Free";
+    font-style:normal; font-weight:900; font-display:swap;
+    src:url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-solid-900.woff2") format("woff2");
+  }
+  @font-face{
+    font-family:"Font Awesome 6 Free";
+    font-style:normal; font-weight:400; font-display:swap;
+    src:url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-regular-400.woff2") format("woff2");
+  }
+  @font-face{
+    font-family:"Font Awesome 6 Brands";
+    font-style:normal; font-weight:400; font-display:swap;
+    src:url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-brands-400.woff2") format("woff2");
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE LOADER ============ -->
+<div id="page-loader" aria-hidden="true">
+  <div class="loader-mark">
+    <span>KP</span>
+  </div>
+</div>
+<noscript><style>#page-loader{display:none !important;}</style></noscript>
+
+<!-- ============ COOKIE BANNER ============ -->
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie notice">
+  <p>We use cookies to improve your browsing experience. By continuing, you agree to our use of cookies.</p>
+  <div class="cookie-actions">
+    <button class="btn-line" id="cookie-decline">Decline</button>
+    <button class="btn-solid" id="cookie-accept">Accept</button>
+  </div>
+</div>
+
+<!-- ============ NEWSLETTER POPUP ============ -->
+<div id="newsletter-popup" class="newsletter-overlay" aria-hidden="true">
+  <div class="newsletter-box">
+    <button class="newsletter-close" id="newsletter-close" aria-label="Close newsletter popup">&times;</button>
+    <span class="eyebrow">Stay Informed</span>
+    <h3>Get New Listings First</h3>
+    <p>Join a short, useful monthly note on new properties and market shifts in Delhi NCR.</p>
+    <form id="newsletter-form" class="newsletter-form">
+      <input type="email" required placeholder="Your email address" aria-label="Email address">
+      <button type="submit" class="btn-solid">Subscribe</button>
+    </form>
+  </div>
+</div>
+
+<!-- ============ HEADER / NAVIGATION ============ -->
+<header id="site-header" class="site-header">
+  <div class="container header-inner">
+    <a href="#home" class="logo">
+      <span class="logo-mark">KP</span>
+      <span class="logo-text">Kakul<em>Properties</em></span>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="primary-nav" class="primary-nav">
+      <ul>
+        <li><a href="#home" class="nav-link active" data-nav>Home</a></li>
+        <li><a href="#about" class="nav-link" data-nav>About</a></li>
+        <li><a href="#properties" class="nav-link" data-nav>Properties</a></li>
+        <li><a href="#services" class="nav-link" data-nav>Services</a></li>
+        <li><a href="#blogs" class="nav-link" data-nav>Blogs</a></li>
+        <li><a href="#testimonials" class="nav-link" data-nav>Testimonials</a></li>
+        <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-right">
+      <button id="dark-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <i class="fa-regular fa-moon"></i>
+      </button>
+      <a href="#contact" class="btn-solid btn-cta">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO SECTION ============ -->
+<section id="home" class="hero">
+  <div class="hero-bg" style="background-image:url('assets/images/hero-1.webp');"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-inner">
+    <div class="hero-copy" data-reveal="left">
+      <span class="eyebrow">Delhi NCR &middot; Since 1999</span>
+      <h1>Find Your Perfect Property in Delhi&nbsp;NCR</h1>
+      <p class="lead">Helping businesses and families discover their ideal space — from first search to final signature.</p>
+      <div class="hero-actions">
+        <a href="#properties" class="btn-solid">Explore Properties</a>
+        <a href="#contact" class="btn-outline-light">Contact Us</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="1000">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Properties Sold</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="25">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="500">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-cards" data-reveal="right">
+      <div class="float-card card-1">
+        <img src="assets/images/hero-2.webp" alt="Modern residential apartment interior">
+        <div class="float-card-info">
+          <span class="fc-title">Aster Residency</span>
+          <span class="fc-sub">Gurugram &middot; ₹1.8 Cr</span>
+        </div>
+      </div>
+      <div class="float-card card-2">
+        <img src="assets/images/hero-3.webp" alt="Glass commercial office building">
+        <div class="float-card-info">
+          <span class="fc-title">Vertex Business Park</span>
+          <span class="fc-sub">Noida &middot; ₹4.2 Cr</span>
+        </div>
+      </div>
+      <div class="float-card card-3">
+        <img src="assets/images/hero-4.webp" alt="Industrial warehouse space">
+        <div class="float-card-info">
+          <span class="fc-title">Skyline Warehouse</span>
+          <span class="fc-sub">Faridabad &middot; ₹2.6 Cr</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="scroll-cue" id="scroll-cue" aria-label="Scroll to next section">
+    <span></span><i class="fa-solid fa-chevron-down"></i>
+  </button>
+</section>
+
+<!-- ============ BREADCRUMB (below hero, minimal) ============ -->
+<nav aria-label="breadcrumb" class="breadcrumb-strip">
+  <div class="container">
+    <ol>
+      <li><a href="#home">Home</a></li>
+      <li aria-current="page">Overview</li>
+    </ol>
+  </div>
+</nav>
+
+<!-- ============ ABOUT SECTION ============ -->
+<section id="about" class="section about-section">
+  <div class="container about-grid">
+    <div class="about-image" data-reveal="left">
+      <img src="assets/images/about.webp" alt="KakulProperties team discussing a property plan">
+      <div class="about-badge">
+        <strong>25+</strong>
+        <span>Years in Delhi NCR</span>
+      </div>
+    </div>
+
+    <div class="about-copy" data-reveal="right">
+      <span class="eyebrow">About KakulProperties</span>
+      <h2>Real estate, handled with a clear head and a steady hand.</h2>
+      <p>For over two decades, KakulProperties has guided families and businesses across Delhi NCR toward spaces that actually fit their lives — not just their budgets. We believe good advice is quieter than good marketing.</p>
+
+      <ul class="feature-list">
+        <li><i class="fa-solid fa-check"></i> Trusted</li>
+        <li><i class="fa-solid fa-check"></i> Experienced</li>
+        <li><i class="fa-solid fa-check"></i> Transparent</li>
+        <li><i class="fa-solid fa-check"></i> Verified Listings</li>
+      </ul>
+
+      <a href="#" class="btn-line">Read More <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROPERTY CATEGORIES ============ -->
+<section class="section categories-section">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="eyebrow">What We Offer</span>
+      <h2>Property Categories</h2>
+    </div>
+
+    <div class="categories-grid">
+      <a href="#properties" class="category-card" data-reveal="up" style="background-image:url('assets/images/category-1.webp')">
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <h3>Industrial</h3>
+          <span class="cat-link">View Properties <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a href="#properties" class="category-card" data-reveal="up" style="background-image:url('assets/images/category-2.webp')">
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <h3>Commercial</h3>
+          <span class="cat-link">View Properties <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a href="#properties" class="category-card" data-reveal="up" style="background-image:url('assets/images/category-3.webp')">
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <h3>Residential</h3>
+          <span class="cat-link">View Properties <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROPERTY SEARCH ============ -->
+<section class="search-section">
+  <div class="container">
+    <form class="search-card" id="property-search" data-reveal="up">
+      <div class="search-field">
+        <label for="s-type">Property Type</label>
+        <select id="s-type">
+          <option>Any Type</option>
+          <option>Residential</option>
+          <option>Commercial</option>
+          <option>Industrial</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label for="s-location">Location</label>
+        <input list="locations" id="s-location" placeholder="e.g. Gurugram">
+        <datalist id="locations">
+          <option value="Gurugram"></option>
+          <option value="Noida"></option>
+          <option value="Faridabad"></option>
+          <option value="Dwarka"></option>
+          <option value="Greater Noida"></option>
+        </datalist>
+      </div>
+      <div class="search-field">
+        <label for="s-budget">Budget</label>
+        <select id="s-budget">
+          <option>Any Budget</option>
+          <option>Under ₹1 Cr</option>
+          <option>₹1 – 3 Cr</option>
+          <option>₹3 – 5 Cr</option>
+          <option>Above ₹5 Cr</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label for="s-area">Area</label>
+        <select id="s-area">
+          <option>Any Area</option>
+          <option>Under 1000 sqft</option>
+          <option>1000 – 2500 sqft</option>
+          <option>2500+ sqft</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-solid search-btn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FEATURED PROPERTIES ============ -->
+<section id="properties" class="section properties-section">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="eyebrow">Featured Listings</span>
+      <h2>Handpicked Properties</h2>
+      <p>A short list, kept current — every listing here is verified and available.</p>
+    </div>
+
+    <div class="properties-grid" id="properties-grid">
+      <!-- Static fallback markup (visible immediately, and if JS is blocked).
+           script.js wires up favorite/share/book-visit interactions on top
+           of this real markup once it runs. -->
+      <div class="property-card" data-reveal="up" data-id="p1">
+        <div class="property-image">
+          <img src="assets/images/address-1.webp" alt="Residential property in Sector 54, Gurugram" loading="lazy">
+          <span class="property-type-tag">Residential</span>
+          <div class="property-icons">
+            <button class="fav-btn" aria-label="Save to favorites"><i class="fa-regular fa-heart"></i></button>
+            <button class="share-btn" aria-label="Share property"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+        <div class="property-body">
+          <div class="property-price">₹1.85 Cr</div>
+          <div class="property-location"><i class="fa-solid fa-location-dot"></i> Sector 54, Gurugram</div>
+          <div class="property-specs">
+            <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+            <span><i class="fa-solid fa-square-parking"></i> 2 Parking</span>
+            <span><i class="fa-solid fa-ruler-combined"></i> 2100 sqft</span>
+          </div>
+          <a href="#contact" class="btn-line book-visit-btn" style="text-align:center;justify-content:center;">Book Visit <i class="fa-solid fa-calendar-check"></i></a>
+        </div>
+      </div>
+
+      <div class="property-card" data-reveal="up" data-id="p2">
+        <div class="property-image">
+          <img src="assets/images/address-2.webp" alt="Commercial property in Sector 62, Noida" loading="lazy">
+          <span class="property-type-tag">Commercial</span>
+          <div class="property-icons">
+            <button class="fav-btn" aria-label="Save to favorites"><i class="fa-regular fa-heart"></i></button>
+            <button class="share-btn" aria-label="Share property"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+        <div class="property-body">
+          <div class="property-price">₹4.20 Cr</div>
+          <div class="property-location"><i class="fa-solid fa-location-dot"></i> Sector 62, Noida</div>
+          <div class="property-specs">
+            <span><i class="fa-solid fa-layer-group"></i> Open Floor</span>
+            <span><i class="fa-solid fa-bath"></i> 4 Baths</span>
+            <span><i class="fa-solid fa-square-parking"></i> 12 Parking</span>
+            <span><i class="fa-solid fa-ruler-combined"></i> 5400 sqft</span>
+          </div>
+          <a href="#contact" class="btn-line book-visit-btn" style="text-align:center;justify-content:center;">Book Visit <i class="fa-solid fa-calendar-check"></i></a>
+        </div>
+      </div>
+
+      <div class="property-card" data-reveal="up" data-id="p3">
+        <div class="property-image">
+          <img src="assets/images/address-3.webp" alt="Industrial property in Sector 24, Faridabad" loading="lazy">
+          <span class="property-type-tag">Industrial</span>
+          <div class="property-icons">
+            <button class="fav-btn" aria-label="Save to favorites"><i class="fa-regular fa-heart"></i></button>
+            <button class="share-btn" aria-label="Share property"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+        <div class="property-body">
+          <div class="property-price">₹2.60 Cr</div>
+          <div class="property-location"><i class="fa-solid fa-location-dot"></i> Sector 24, Faridabad</div>
+          <div class="property-specs">
+            <span><i class="fa-solid fa-layer-group"></i> Open Floor</span>
+            <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+            <span><i class="fa-solid fa-square-parking"></i> 6 Parking</span>
+            <span><i class="fa-solid fa-ruler-combined"></i> 8000 sqft</span>
+          </div>
+          <a href="#contact" class="btn-line book-visit-btn" style="text-align:center;justify-content:center;">Book Visit <i class="fa-solid fa-calendar-check"></i></a>
+        </div>
+      </div>
+
+      <div class="property-card" data-reveal="up" data-id="p4">
+        <div class="property-image">
+          <img src="assets/images/address-4.webp" alt="Residential property in Dwarka Sector 12, Delhi" loading="lazy">
+          <span class="property-type-tag">Residential</span>
+          <div class="property-icons">
+            <button class="fav-btn" aria-label="Save to favorites"><i class="fa-regular fa-heart"></i></button>
+            <button class="share-btn" aria-label="Share property"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+        <div class="property-body">
+          <div class="property-price">₹2.95 Cr</div>
+          <div class="property-location"><i class="fa-solid fa-location-dot"></i> Dwarka Sector 12, Delhi</div>
+          <div class="property-specs">
+            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+            <span><i class="fa-solid fa-square-parking"></i> 2 Parking</span>
+            <span><i class="fa-solid fa-ruler-combined"></i> 2600 sqft</span>
+          </div>
+          <a href="#contact" class="btn-line book-visit-btn" style="text-align:center;justify-content:center;">Book Visit <i class="fa-solid fa-calendar-check"></i></a>
+        </div>
+      </div>
+
+      <div class="property-card" data-reveal="up" data-id="p5">
+        <div class="property-image">
+          <img src="assets/images/address-5.webp" alt="Commercial property on Golf Course Road, Gurugram" loading="lazy">
+          <span class="property-type-tag">Commercial</span>
+          <div class="property-icons">
+            <button class="fav-btn" aria-label="Save to favorites"><i class="fa-regular fa-heart"></i></button>
+            <button class="share-btn" aria-label="Share property"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+        <div class="property-body">
+          <div class="property-price">₹3.40 Cr</div>
+          <div class="property-location"><i class="fa-solid fa-location-dot"></i> Golf Course Road, Gurugram</div>
+          <div class="property-specs">
+            <span><i class="fa-solid fa-layer-group"></i> Open Floor</span>
+            <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+            <span><i class="fa-solid fa-square-parking"></i> 8 Parking</span>
+            <span><i class="fa-solid fa-ruler-combined"></i> 3200 sqft</span>
+          </div>
+          <a href="#contact" class="btn-line book-visit-btn" style="text-align:center;justify-content:center;">Book Visit <i class="fa-solid fa-calendar-check"></i></a>
+        </div>
+      </div>
+
+      <div class="property-card" data-reveal="up" data-id="p6">
+        <div class="property-image">
+          <img src="assets/images/address-6.webp" alt="Residential property in Sector 137, Noida" loading="lazy">
+          <span class="property-type-tag">Residential</span>
+          <div class="property-icons">
+            <button class="fav-btn" aria-label="Save to favorites"><i class="fa-regular fa-heart"></i></button>
+            <button class="share-btn" aria-label="Share property"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+        <div class="property-body">
+          <div class="property-price">₹1.35 Cr</div>
+          <div class="property-location"><i class="fa-solid fa-location-dot"></i> Sector 137, Noida</div>
+          <div class="property-specs">
+            <span><i class="fa-solid fa-bed"></i> 2 Beds</span>
+            <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+            <span><i class="fa-solid fa-square-parking"></i> 1 Parking</span>
+            <span><i class="fa-solid fa-ruler-combined"></i> 1650 sqft</span>
+          </div>
+          <a href="#contact" class="btn-line book-visit-btn" style="text-align:center;justify-content:center;">Book Visit <i class="fa-solid fa-calendar-check"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES SECTION ============ -->
+<section id="services" class="section services-section">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="eyebrow">How We Help</span>
+      <h2>Our Services</h2>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><i class="fa-solid fa-house-circle-check"></i></div>
+        <h3>Property Buying</h3>
+        <p>End-to-end guidance, from shortlisting to closing.</p>
+      </div>
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><i class="fa-solid fa-tags"></i></div>
+        <h3>Property Selling</h3>
+        <p>Fair valuation and a plan to reach serious buyers.</p>
+      </div>
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <h3>Investment Consulting</h3>
+        <p>Data-backed advice on where value is heading.</p>
+      </div>
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><i class="fa-solid fa-building"></i></div>
+        <h3>Commercial Leasing</h3>
+        <p>Office and retail space matched to your business.</p>
+      </div>
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><i class="fa-solid fa-warehouse"></i></div>
+        <h3>Industrial Space</h3>
+        <p>Warehousing and manufacturing units, fully vetted.</p>
+      </div>
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><i class="fa-solid fa-gavel"></i></div>
+        <h3>Legal Documentation</h3>
+        <p>Contracts and registration handled with care.</p>
+      </div>
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+        <h3>Loan Assistance</h3>
+        <p>Bank tie-ups that make financing straightforward.</p>
+      </div>
+      <div class="service-card" data-reveal="up">
+        <div class="service-icon"><i class="fa-solid fa-key"></i></div>
+        <h3>Property Management</h3>
+        <p>Ongoing upkeep and tenant coordination.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="section why-section">
+  <div class="container why-grid">
+    <div class="why-image" data-reveal="left">
+      <img src="assets/images/handshake.webp" alt="Handshake closing a property deal">
+    </div>
+    <div class="why-content" data-reveal="right">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>The details most agencies skip</h2>
+
+      <div class="why-list">
+        <div class="why-item">
+          <i class="fa-solid fa-shield-halved"></i>
+          <div><h4>Trust &amp; Transparency</h4><p>Clear terms, no hidden charges.</p></div>
+        </div>
+        <div class="why-item">
+          <i class="fa-solid fa-diagram-project"></i>
+          <div><h4>Strong Network</h4><p>Direct access to owners and developers.</p></div>
+        </div>
+        <div class="why-item">
+          <i class="fa-solid fa-award"></i>
+          <div><h4>25 Years Experience</h4><p>Every NCR micro-market, known firsthand.</p></div>
+        </div>
+        <div class="why-item">
+          <i class="fa-solid fa-user-check"></i>
+          <div><h4>Customer First</h4><p>We advise, we don't push.</p></div>
+        </div>
+        <div class="why-item">
+          <i class="fa-solid fa-file-shield"></i>
+          <div><h4>Verified Documentation</h4><p>Titles checked before you sign anything.</p></div>
+        </div>
+        <div class="why-item">
+          <i class="fa-solid fa-seedling"></i>
+          <div><h4>Investment Guidance</h4><p>Honest read on long-term value.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="testimonials" class="section testimonials-section">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="eyebrow">Client Stories</span>
+      <h2>What People Say</h2>
+    </div>
+
+    <div class="testimonial-carousel" id="testimonial-carousel" data-reveal="up">
+      <div class="testimonial-track" id="testimonial-track">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"KakulProperties found us a warehouse in Faridabad within two weeks — paperwork and all. Straightforward from start to finish."</p>
+          <div class="testimonial-person">
+            <img src="assets/images/malhotra.webp" alt="Rohani Malhotra">
+            <div><strong>Rohani Malhotra</strong><span>Founder, Malhotra Logistics</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"We were first-time buyers and nervous about it. The team explained every clause before we signed. Genuinely reassuring."</p>
+          <div class="testimonial-person">
+            <img src="assets/images/nair.webp" alt="Priya Nair">
+            <div><strong>Priya Nair</strong><span>Software Engineer</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Leased two floors of office space in Noida through them. Fair pricing and a landlord relationship that's stayed smooth since."</p>
+          <div class="testimonial-person">
+            <img src="assets/images/kapoor.webp" alt="Arjun Kapoor">
+            <div><strong>Arjun Kapoor</strong><span>Operations Head, Kapoor Textiles</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-dots" id="testimonial-dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUR BLOGS ============ -->
+<section id="blogs" class="section blogs-section">
+  <div class="container">
+    <div class="section-head" data-reveal="up">
+      <span class="eyebrow">Insights</span>
+      <h2>Our Blogs</h2>
+    </div>
+
+    <div class="blogs-grid">
+      <article class="blog-card" data-reveal="up">
+        <div class="blog-image">
+          <img src="assets/images/Market Trends post.webp" alt="Delhi NCR skyline at dusk">
+          <span class="blog-date">12 Jul 2026</span>
+        </div>
+        <span class="blog-category">Market Trends</span>
+        <h3>Where Delhi NCR Property Prices Are Heading in 2026</h3>
+        <p>A grounded look at the corridors seeing genuine demand versus hype.</p>
+        <a href="#" class="blog-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="blog-card" data-reveal="up">
+        <div class="blog-image">
+          <img src="assets/images/Legal post.webp" alt="Person reviewing documents at a desk">
+          <span class="blog-date">03 Jul 2026</span>
+        </div>
+        <span class="blog-category">Legal</span>
+        <h3>A Plain-English Guide to Property Registration</h3>
+        <p>The paperwork, in the order you'll actually need it.</p>
+        <a href="#" class="blog-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="blog-card" data-reveal="up">
+        <div class="blog-image">
+          <img src="assets/images/Industrial post.webp" alt="Modern warehouse interior">
+          <span class="blog-date">21 Jun 2026</span>
+        </div>
+        <span class="blog-category">Industrial</span>
+        <h3>Choosing an Industrial Space That Scales With You</h3>
+        <p>Ceiling height, loading bays, and zoning questions worth asking early.</p>
+        <a href="#" class="blog-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ SECTION ============ -->
+<section class="section faq-section">
+  <div class="container faq-grid">
+    <div class="faq-head" data-reveal="left">
+      <span class="eyebrow">Common Questions</span>
+      <h2>Frequently Asked Questions</h2>
+      <p>Still unsure about something? <a href="#contact">Ask us directly</a>.</p>
+    </div>
+
+    <div class="accordion faq-accordion" id="faqAccordion" data-reveal="right">
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="faqOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="true" aria-controls="faqCollapseOne">
+            What does the buying process look like?
+          </button>
+        </h3>
+        <div id="faqCollapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">We shortlist properties matching your brief, arrange visits, verify titles, negotiate terms, and support you through registration.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="faqTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
+            How does commercial leasing work?
+          </button>
+        </h3>
+        <div id="faqCollapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">We match your space and budget needs to landlords in our network, then handle lease terms, deposits, and fit-out timelines.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="faqThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree" aria-expanded="false" aria-controls="faqCollapseThree">
+            What should I check before buying industrial property?
+          </button>
+        </h3>
+        <div id="faqCollapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Zoning permissions, power load capacity, access roads for heavy vehicles, and existing environmental clearances.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="faqFour">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFour" aria-expanded="false" aria-controls="faqCollapseFour">
+            How long does registration usually take?
+          </button>
+        </h3>
+        <div id="faqCollapseFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Typically 2–4 weeks once documents are in order, though it varies by municipality.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="faqFive">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFive" aria-expanded="false" aria-controls="faqCollapseFive">
+            Can you help arrange a home loan?
+          </button>
+        </h3>
+        <div id="faqCollapseFive" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Yes — we work with several banks and NBFCs and can help you compare offers before you commit.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CALL TO ACTION ============ -->
+<section class="cta-banner">
+  <div class="container cta-inner" data-reveal="up">
+    <h2>Looking for Your Dream Property?</h2>
+    <a href="#contact" class="btn-solid-light">Book Free Consultation</a>
+  </div>
+</section>
+
+<!-- ============ CONTACT SECTION ============ -->
+<section id="contact" class="section contact-section">
+  <div class="container contact-grid">
+    <div class="contact-info" data-reveal="left">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Visit or Reach Us</h2>
+
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-phone"></i> <a href="tel:+911244567890">+91 124 456 7890</a></li>
+        <li><i class="fa-solid fa-envelope"></i> <a href="mailto:hello@kakulproperties.in">hello@kakulproperties.in</a></li>
+        <li><i class="fa-solid fa-location-dot"></i> 4th Floor, Global Business Park, MG Road, Gurugram, Haryana</li>
+        <li><i class="fa-solid fa-clock"></i> Mon – Sat: 10:00 AM – 7:00 PM</li>
+      </ul>
+
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+
+      <div class="map-embed">
+        <iframe title="KakulProperties office location" src="https://www.google.com/maps?q=MG+Road+Gurugram&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contact-form" data-reveal="right" novalidate>
+      <h3>Send a Message</h3>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="c-name">Name</label>
+          <input type="text" id="c-name" required>
+          <span class="error-msg">Please enter your name.</span>
+        </div>
+        <div class="form-field">
+          <label for="c-email">Email</label>
+          <input type="email" id="c-email" required>
+          <span class="error-msg">Please enter a valid email.</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="c-phone">Phone</label>
+          <input type="tel" id="c-phone" required pattern="[0-9]{10}">
+          <span class="error-msg">Please enter a 10-digit phone number.</span>
+        </div>
+        <div class="form-field">
+          <label for="c-subject">Subject</label>
+          <input type="text" id="c-subject" required>
+          <span class="error-msg">Please enter a subject.</span>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="c-message">Message</label>
+        <textarea id="c-message" rows="4" required></textarea>
+        <span class="error-msg">Please enter a message.</span>
+      </div>
+
+      <div class="form-field captcha-field">
+        <label for="c-captcha">Verify: what is <span id="captcha-question">4 + 3</span>?</label>
+        <input type="text" id="c-captcha" required>
+        <span class="error-msg">Please answer the verification question correctly.</span>
+      </div>
+
+      <button type="submit" class="btn-solid form-submit">Submit Message</button>
+      <p class="form-success" id="form-success">Thank you — your message has been sent. We'll get back to you shortly.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col footer-brand">
+      <a href="#home" class="logo">
+        <span class="logo-mark">KP</span>
+        <span class="logo-text">Kakul<em>Properties</em></span>
+      </a>
+      <p>We Sell Space — trusted real estate consulting across Delhi NCR since 1999.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#blogs">Blogs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Property Buying</a></li>
+        <li><a href="#services">Property Selling</a></li>
+        <li><a href="#services">Commercial Leasing</a></li>
+        <li><a href="#services">Investment Consulting</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>Occasional listings and market notes — no spam.</p>
+      <form class="footer-newsletter" id="footer-newsletter">
+        <input type="email" required placeholder="Email address" aria-label="Email address">
+        <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>&copy; <span id="year"></span> KakulProperties. All rights reserved.</span>
+      <span>We Sell Space</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ BACK TO TOP ============ -->
+<button id="back-to-top" class="back-to-top" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- ============ FLOATING WHATSAPP ============ -->
+<a href="https://wa.me/911244567890" target="_blank" rel="noopener" class="whatsapp-float pulse" aria-label="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- ============ FLOATING CALL BUTTON ============ -->
+<a href="tel:+911244567890" class="call-float" aria-label="Call us">
+  <i class="fa-solid fa-phone"></i>
+</a>
+
+<!-- Bootstrap Bundle JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+{
+  "users": [],
+  "sessions": [],
+  "properties": [
+    {
+      "id": "p1",
+      "type": "Residential",
+      "price": 18500000,
+      "priceLabel": "₹1.85 Cr",
+      "location": "Sector 54, Gurugram",
+      "area": 2100,
+      "beds": 3,
+      "baths": 3,
+      "parking": 2,
+      "images": [
+        "assets/images/address-1.webp"
+      ],
+      "description": "Spacious 3BHK with modern fittings.",
+      "status": "available",
+      "createdAt": "2026-06-01T00:00:00.000Z"
+    },
+    {
+      "id": "p2",
+      "type": "Commercial",
+      "price": 42000000,
+      "priceLabel": "₹4.20 Cr",
+      "location": "Sector 62, Noida",
+      "area": 5400,
+      "beds": 0,
+      "baths": 4,
+      "parking": 12,
+      "images": [
+        "assets/images/address-2.webp"
+      ],
+      "description": "Grade-A office floor plate.",
+      "status": "available",
+      "createdAt": "2026-06-02T00:00:00.000Z"
+    },
+    {
+      "id": "p3",
+      "type": "Industrial",
+      "price": 26000000,
+      "priceLabel": "₹2.60 Cr",
+      "location": "Sector 24, Faridabad",
+      "area": 8000,
+      "beds": 0,
+      "baths": 2,
+      "parking": 6,
+      "images": [
+        "assets/images/address-3.webp"
+      ],
+      "description": "Warehouse with high ceiling clearance.",
+      "status": "available",
+      "createdAt": "2026-06-03T00:00:00.000Z"
+    },
+    {
+      "id": "p4",
+      "type": "Residential",
+      "price": 29500000,
+      "priceLabel": "₹2.95 Cr",
+      "location": "Dwarka Sector 12, Delhi",
+      "area": 2600,
+      "beds": 4,
+      "baths": 3,
+      "parking": 2,
+      "images": [
+        "assets/images/address-4.webp"
+      ],
+      "description": "4BHK builder floor, corner plot.",
+      "status": "available",
+      "createdAt": "2026-06-04T00:00:00.000Z"
+    },
+    {
+      "id": "p5",
+      "type": "Commercial",
+      "price": 34000000,
+      "priceLabel": "₹3.40 Cr",
+      "location": "Golf Course Road, Gurugram",
+      "area": 3200,
+      "beds": 0,
+      "baths": 2,
+      "parking": 8,
+      "images": [
+        "assets/images/address-5.webp"
+      ],
+      "description": "Retail-ready shell space.",
+      "status": "available",
+      "createdAt": "2026-06-05T00:00:00.000Z"
+    },
+    {
+      "id": "p6",
+      "type": "Residential",
+      "price": 13500000,
+      "priceLabel": "₹1.35 Cr",
+      "location": "Sector 137, Noida",
+      "area": 1650,
+      "beds": 2,
+      "baths": 2,
+      "parking": 1,
+      "images": [
+        "assets/images/address-6.webp"
+      ],
+      "description": "Compact 2BHK, ready to move.",
+      "status": "available",
+      "createdAt": "2026-06-06T00:00:00.000Z"
+    }
+  ],
+  "favorites": [],
+  "leads": [
+    {
+      "id": "lead_msbdozhj_kvuv8j",
+      "createdAt": "2026-08-02T05:47:24.199Z",
+      "name": "abhay",
+      "email": "abhaypratapabhay20@gmail.com",
+      "phone": "9760975257",
+      "subject": "to buy a house",
+      "message": "i want to buy a house and my budget around 1cr to 3cr ",
+      "source": "contact"
+    }
+  ]
+}
