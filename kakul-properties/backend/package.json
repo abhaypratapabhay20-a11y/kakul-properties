@@ -1,0 +1,13 @@
+{
+  "name": "kakul-backend",
+  "version": "1.0.0",
+  "description": "Kakul Properties backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.14",
+    "dotenv": "^16.4.5"
+  }
+}
