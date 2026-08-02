@@ -11,7 +11,7 @@
      Change this if your backend runs somewhere other than localhost:4000
      (e.g. once you deploy it to a real server/domain).
   --------------------------------------------------------------------- */
-  var API_BASE = 'http://localhost:4000';
+  var API_BASE = 'https://kakul-backend.onrender.com';
 
   /* ---------------------------------------------------------------------
      PAGE LOADER
